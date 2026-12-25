@@ -1,48 +1,36 @@
-# Portfolio Website — Raad Al-Wajeeh
+# Portfolio
 
-This repository contains my personal portfolio website.
+Personal portfolio website of Raad Al-Wajeeh, a software development student and junior web developer in the Netherlands.
 
-The portfolio is designed to present my background, skills, and selected projects in a clear and professional way. It is intended for companies, schools, and anyone interested in my work as a Software Development student.
+**Live:** <https://raadwajeeh.github.io/portfolio/>
 
----
+## Pages
 
-## About the Project
+- **Home:** short introduction
+- **About:** background, skills and languages
+- **Projects:** client websites, school projects and personal work
+- **Contact:** contact details and form
 
-This portfolio website includes:
-- A short introduction and professional overview
-- An “About Me” section with skills and background
-- A projects page with public and private project examples
-- A contact page for direct communication
+## Tech stack
 
-Some projects shown are private and therefore cannot be shared publicly. These projects are included to demonstrate experience and can be discussed upon request.
+HTML and CSS, without a framework or JavaScript. The mobile menu works with CSS only.
 
----
+## Run locally
 
-## Technologies Used
+Clone the project and open `index.html` in a browser:
 
-- HTML5  
-- CSS3  
-- Responsive Web Design  
-- Git & GitHub  
+```bash
+git clone https://github.com/Raadwajeeh/portfolio.git
+```
 
-The website is built without JavaScript frameworks or back-end logic and focuses on clean structure, readability, and usability.
+## Project structure
 
----
-
-## Project Structure
-
-
----
-
-## Contact
-
-If you would like to get in touch, collaborate, or ask a question, you can contact me via the contact page on the website or by email.
-
-📧 Email: rwajeeh.nl@gmail.com  
-🌐 Portfolio: https://raadwajeeh.github.io/Portfolio/
-
----
-
-## Status
-
-This portfolio is actively maintained and updated as I continue developing my skills and working on new projects.
+```text
+portfolio/
+├── index.html
+├── about.html
+├── projects.html
+├── contact.html
+├── style.css
+└── photos/
+```

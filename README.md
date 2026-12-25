@@ -8,7 +8,7 @@ Personal portfolio website of Raad Al-Wajeeh, a software development student and
 
 - **Home:** short introduction
 - **About:** background, skills and languages
-- **Projects:** client websites, a game and personal work
+- **Projects:** client websites, school projects and personal work
 - **Contact:** contact details and form
 
 ## Tech stack

@@ -4,6 +4,8 @@ Personal portfolio website of Raad Al-Wajeeh, a software development student and
 
 **Live:** <https://raadwajeeh.github.io/portfolio/>
 
+![Homepage of the portfolio](docs/screenshot.webp)
+
 ## Pages
 
 - **Home:** short introduction
